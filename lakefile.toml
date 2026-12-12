@@ -1,0 +1,5 @@
+name = "doubao-nobel-interpeace-participatory-peacebuilding-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
